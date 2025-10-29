@@ -24,6 +24,7 @@ with st.sidebar:
 
 if page == "简介页面":
     st.title("企鹅分类器🐧")
+    st.markdown('######你充Q币吗💰️')
     st.header("数据集介绍")
     st.markdown("""
     该数据集是用于数据探索和数据可视化的一个出色的数据集，也可以作为机器学习入门练习。
